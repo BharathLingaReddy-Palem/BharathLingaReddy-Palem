@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="590" viewBox="0 0 1440 590" role="img" aria-labelledby="title desc"><title id="title">Bharath’s public portfolio dashboard</title><desc id="desc">10 public project repositories. Primary languages: {&#x27;Python&#x27;: 4, &#x27;Jupyter Notebook&#x27;: 3, &#x27;HTML&#x27;: 1, &#x27;PHP&#x27;: 1, &#x27;TypeScript&#x27;: 1}. Repository creation timeline. Updated 2026-11-16.</desc><rect width="1440" height="590" rx="16" fill="#080F1A"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="590" viewBox="0 0 1440 590" role="img" aria-labelledby="title desc"><title id="title">Bharath’s public portfolio dashboard</title><desc id="desc">11 public project repositories. Primary languages: {&#x27;Python&#x27;: 4, &#x27;Jupyter Notebook&#x27;: 3, &#x27;HTML&#x27;: 1, &#x27;JavaScript&#x27;: 1, &#x27;PHP&#x27;: 1, &#x27;TypeScript&#x27;: 1}. Repository creation timeline. Updated 2026-11-23.</desc><rect width="1440" height="590" rx="16" fill="#080F1A"/>
 <style>.trace{stroke-dasharray:1600;stroke-dashoffset:1600;animation:reveal 3s ease forwards}.grow{transform-box:fill-box;transform-origin:left;animation:grow 1.5s ease both}.endpoint{animation:pulse 4s ease-in-out infinite}@keyframes reveal{to{stroke-dashoffset:0}}@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}@keyframes pulse{50%{opacity:.4}}@media(prefers-reduced-motion:reduce){.trace,.grow,.endpoint{animation:none}.trace{stroke-dashoffset:0}}</style>
 <text x="36" y="44" fill="#97ACC0" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="start">PORTFOLIO / SIGNAL</text>
-<text x="1404" y="44" fill="#97ACC0" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="end">PUBLIC GITHUB DATA · 2026-11-16</text>
+<text x="1404" y="44" fill="#97ACC0" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="end">PUBLIC GITHUB DATA · 2026-11-23</text>
 <rect x="36" y="71" width="315" height="108" rx="9" fill="#101C2B" stroke="#273C51"/>
-<text x="58" y="127" fill="#EDF3F7" font-family="Arial,Helvetica,sans-serif" font-size="42" font-weight="700" text-anchor="start">10</text>
+<text x="58" y="127" fill="#EDF3F7" font-family="Arial,Helvetica,sans-serif" font-size="42" font-weight="700" text-anchor="start">11</text>
 <text x="58" y="154" fill="#97ACC0" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" text-anchor="start">PUBLIC PROJECTS</text>
 <rect x="387" y="71" width="315" height="108" rx="9" fill="#101C2B" stroke="#273C51"/>
-<text x="409" y="127" fill="#EDF3F7" font-family="Arial,Helvetica,sans-serif" font-size="42" font-weight="700" text-anchor="start">05</text>
+<text x="409" y="127" fill="#EDF3F7" font-family="Arial,Helvetica,sans-serif" font-size="42" font-weight="700" text-anchor="start">06</text>
 <text x="409" y="154" fill="#97ACC0" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" text-anchor="start">PRIMARY LANGUAGES</text>
 <rect x="738" y="71" width="315" height="108" rx="9" fill="#101C2B" stroke="#273C51"/>
 <text x="760" y="127" fill="#EDF3F7" font-family="Arial,Helvetica,sans-serif" font-size="42" font-weight="700" text-anchor="start">04</text>
@@ -20,33 +20,36 @@
 <text x="745" y="251" fill="#97ACC0" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" text-anchor="start">Cumulative public project repositories</text>
 <path d="M710 213V544" stroke="#273C51"/>
 <text x="36" y="297" fill="#EDF3F7" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" text-anchor="start">Python</text>
-<rect x="230" y="283" width="330" height="13" rx="6" fill="#273C51"/><rect class="grow" x="230" y="283" width="132.00" height="13" rx="6" fill="#75EAF5"/>
-<text x="657" y="297" fill="#97ACC0" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" text-anchor="end">4 / 40%</text>
+<rect x="230" y="283" width="330" height="13" rx="6" fill="#273C51"/><rect class="grow" x="230" y="283" width="120.00" height="13" rx="6" fill="#75EAF5"/>
+<text x="657" y="297" fill="#97ACC0" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" text-anchor="end">4 / 36%</text>
 <text x="36" y="345" fill="#EDF3F7" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" text-anchor="start">Jupyter Notebook</text>
-<rect x="230" y="331" width="330" height="13" rx="6" fill="#273C51"/><rect class="grow" x="230" y="331" width="99.00" height="13" rx="6" fill="#9FBFF7"/>
-<text x="657" y="345" fill="#97ACC0" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" text-anchor="end">3 / 30%</text>
+<rect x="230" y="331" width="330" height="13" rx="6" fill="#273C51"/><rect class="grow" x="230" y="331" width="90.00" height="13" rx="6" fill="#9FBFF7"/>
+<text x="657" y="345" fill="#97ACC0" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" text-anchor="end">3 / 27%</text>
 <text x="36" y="393" fill="#EDF3F7" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" text-anchor="start">HTML</text>
-<rect x="230" y="379" width="330" height="13" rx="6" fill="#273C51"/><rect class="grow" x="230" y="379" width="33.00" height="13" rx="6" fill="#BBA4FF"/>
-<text x="657" y="393" fill="#97ACC0" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" text-anchor="end">1 / 10%</text>
-<text x="36" y="441" fill="#EDF3F7" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" text-anchor="start">PHP</text>
-<rect x="230" y="427" width="330" height="13" rx="6" fill="#273C51"/><rect class="grow" x="230" y="427" width="33.00" height="13" rx="6" fill="#F7C7A1"/>
-<text x="657" y="441" fill="#97ACC0" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" text-anchor="end">1 / 10%</text>
-<text x="36" y="489" fill="#EDF3F7" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" text-anchor="start">TypeScript</text>
-<rect x="230" y="475" width="330" height="13" rx="6" fill="#273C51"/><rect class="grow" x="230" y="475" width="33.00" height="13" rx="6" fill="#7ADBC2"/>
-<text x="657" y="489" fill="#97ACC0" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" text-anchor="end">1 / 10%</text>
+<rect x="230" y="379" width="330" height="13" rx="6" fill="#273C51"/><rect class="grow" x="230" y="379" width="30.00" height="13" rx="6" fill="#BBA4FF"/>
+<text x="657" y="393" fill="#97ACC0" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" text-anchor="end">1 / 9%</text>
+<text x="36" y="441" fill="#EDF3F7" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" text-anchor="start">JavaScript</text>
+<rect x="230" y="427" width="330" height="13" rx="6" fill="#273C51"/><rect class="grow" x="230" y="427" width="30.00" height="13" rx="6" fill="#F7C7A1"/>
+<text x="657" y="441" fill="#97ACC0" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" text-anchor="end">1 / 9%</text>
+<text x="36" y="489" fill="#EDF3F7" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" text-anchor="start">PHP</text>
+<rect x="230" y="475" width="330" height="13" rx="6" fill="#273C51"/><rect class="grow" x="230" y="475" width="30.00" height="13" rx="6" fill="#7ADBC2"/>
+<text x="657" y="489" fill="#97ACC0" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" text-anchor="end">1 / 9%</text>
+<text x="36" y="537" fill="#EDF3F7" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" text-anchor="start">TypeScript</text>
+<rect x="230" y="523" width="330" height="13" rx="6" fill="#273C51"/><rect class="grow" x="230" y="523" width="30.00" height="13" rx="6" fill="#EDACC9"/>
+<text x="657" y="537" fill="#97ACC0" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" text-anchor="end">1 / 9%</text>
 <path d="M771 492.0H1398" stroke="#273C51" stroke-dasharray="3 5"/>
 <text x="757" y="496.0" fill="#97ACC0" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="400" text-anchor="end">0</text>
-<path d="M771 388.5H1398" stroke="#273C51" stroke-dasharray="3 5"/>
-<text x="757" y="392.5" fill="#97ACC0" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="400" text-anchor="end">5</text>
+<path d="M771 397.9090909090909H1398" stroke="#273C51" stroke-dasharray="3 5"/>
+<text x="757" y="401.9090909090909" fill="#97ACC0" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="400" text-anchor="end">5</text>
 <path d="M771 285.0H1398" stroke="#273C51" stroke-dasharray="3 5"/>
-<text x="757" y="289.0" fill="#97ACC0" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="400" text-anchor="end">10</text>
-<path d="M771.0,450.6L805.8,429.9L840.7,429.9L875.5,429.9L910.3,429.9L945.2,429.9L980.0,429.9L1014.8,429.9L1049.7,429.9L1084.5,429.9L1119.3,388.5L1154.2,347.1L1189.0,347.1L1223.8,347.1L1258.7,305.7L1293.5,305.7L1328.3,305.7L1363.2,285.0L1398.0,285.0L1398,492L771,492Z" fill="#75EAF5" opacity=".1"/><path class="trace" d="M771.0,450.6L805.8,429.9L840.7,429.9L875.5,429.9L910.3,429.9L945.2,429.9L980.0,429.9L1014.8,429.9L1049.7,429.9L1084.5,429.9L1119.3,388.5L1154.2,347.1L1189.0,347.1L1223.8,347.1L1258.7,305.7L1293.5,305.7L1328.3,305.7L1363.2,285.0L1398.0,285.0" fill="none" stroke="#75EAF5" stroke-width="3" stroke-linejoin="round"/>
-<circle class="endpoint" cx="771.0" cy="450.6" r="4" fill="#75EAF5"/>
-<circle class="endpoint" cx="805.8" cy="429.9" r="4" fill="#75EAF5"/>
-<circle class="endpoint" cx="1119.3" cy="388.5" r="4" fill="#75EAF5"/>
-<circle class="endpoint" cx="1154.2" cy="347.1" r="4" fill="#75EAF5"/>
-<circle class="endpoint" cx="1258.7" cy="305.7" r="4" fill="#75EAF5"/>
-<circle class="endpoint" cx="1363.2" cy="285.0" r="4" fill="#75EAF5"/>
+<text x="757" y="289.0" fill="#97ACC0" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="400" text-anchor="end">11</text>
+<path d="M771.0,454.4L805.8,435.5L840.7,435.5L875.5,435.5L910.3,435.5L945.2,435.5L980.0,435.5L1014.8,435.5L1049.7,435.5L1084.5,435.5L1119.3,397.9L1154.2,360.3L1189.0,360.3L1223.8,360.3L1258.7,322.6L1293.5,322.6L1328.3,322.6L1363.2,303.8L1398.0,285.0L1398,492L771,492Z" fill="#75EAF5" opacity=".1"/><path class="trace" d="M771.0,454.4L805.8,435.5L840.7,435.5L875.5,435.5L910.3,435.5L945.2,435.5L980.0,435.5L1014.8,435.5L1049.7,435.5L1084.5,435.5L1119.3,397.9L1154.2,360.3L1189.0,360.3L1223.8,360.3L1258.7,322.6L1293.5,322.6L1328.3,322.6L1363.2,303.8L1398.0,285.0" fill="none" stroke="#75EAF5" stroke-width="3" stroke-linejoin="round"/>
+<circle class="endpoint" cx="771.0" cy="454.4" r="4" fill="#75EAF5"/>
+<circle class="endpoint" cx="805.8" cy="435.5" r="4" fill="#75EAF5"/>
+<circle class="endpoint" cx="1119.3" cy="397.9" r="4" fill="#75EAF5"/>
+<circle class="endpoint" cx="1154.2" cy="360.3" r="4" fill="#75EAF5"/>
+<circle class="endpoint" cx="1258.7" cy="322.6" r="4" fill="#75EAF5"/>
+<circle class="endpoint" cx="1363.2" cy="303.8" r="4" fill="#75EAF5"/>
 <circle class="endpoint" cx="1398.0" cy="285.0" r="4" fill="#75EAF5"/>
 <text x="771.0" y="521" fill="#97ACC0" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="middle">May 2025</text>
 <text x="1084.5" y="521" fill="#97ACC0" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="middle">Feb 2026</text>
