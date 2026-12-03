@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://bharath-linga-reddy-palem.pages.dev/"><strong>LIVE PORTFOLIO ↗</strong></a> &nbsp; / &nbsp;
-  <a href="https://drive.google.com/file/d/1A1dIws-mW-qgE8Ys8-EuZ-_DlSM0LVdS/view?usp=drive_link"><strong>RÉSUMÉ ↗</strong></a>
+  <a href="https://drive.google.com/file/d/17WLKrB_-hOhHaUD2i7eVfmFUAX8IwDo3/view?usp=sharing"><strong>RÉSUMÉ ↗</strong></a>
 </p>
 
 ## The brief
