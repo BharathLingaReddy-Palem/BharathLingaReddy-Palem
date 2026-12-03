@@ -7,11 +7,7 @@
 
 <p align="center">
   <a href="https://bharath-linga-reddy-palem.pages.dev/"><strong>LIVE PORTFOLIO ↗</strong></a> &nbsp; / &nbsp;
-  <a href="#the-brief"><strong>THE HUMAN</strong></a> &nbsp; / &nbsp;
-  <a href="#project-constellation"><strong>THE CONSTELLATION</strong></a> &nbsp; / &nbsp;
-  <a href="#selected-systems"><strong>THE BUILDS</strong></a> &nbsp; / &nbsp;
-  <a href="#portfolio-signal"><strong>THE SIGNAL</strong></a> &nbsp; / &nbsp;
-  <a href="#connect"><strong>CONNECT ↗</strong></a>
+  <a href="https://drive.google.com/file/d/1A1dIws-mW-qgE8Ys8-EuZ-_DlSM0LVdS/view?usp=drive_link"><strong>RÉSUMÉ ↗</strong></a>
 </p>
 
 ## The brief
@@ -145,7 +141,7 @@ The artwork is schematic. The portfolio charts use real public repository metada
 
 I’m open to AI/ML & Python internships and conversations about practical AI applications.
 
-**[View my résumé ↗](https://drive.google.com/file/d/1A1dIws-mW-qgE8Ys8-EuZ-_DlSM0LVdS/view?usp=drive_link)** · **[Explore my live portfolio →](https://bharath-linga-reddy-palem.pages.dev/)** · [Start a conversation →](https://bharath-linga-reddy-palem.pages.dev/#contact)
+**[Explore my live portfolio →](https://bharath-linga-reddy-palem.pages.dev/)** · [Start a conversation →](https://bharath-linga-reddy-palem.pages.dev/#contact)
 
 <p>
 <a href="https://www.linkedin.com/in/bharath-linga-reddy-palem-523a6b449/"><img src="./assets/linkedin.svg" alt="Connect on LinkedIn" height="42" /></a>
